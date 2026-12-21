@@ -12,7 +12,7 @@ window.portfolio = {
     soundButton: true,
     socials: {
       GitHub: "https://github.com/ROYALKINGSJ",
-      LinkedIn: "https://linkedin.com/in/tech-com-35705a235",
+      LinkedIn: "https://linkedin.com/in/sanskar-jaiswal-35705a235",
       ArtStation: "https://royalkingsj.artstation.com",
       Sketchfab: "https://sketchfab.com/ROYALKINGSJ",
       Gumroad: "https://royalkingsj.gumroad.com/",
@@ -72,8 +72,8 @@ window.portfolio = {
   ],
 
   skills: [
-    { title: "Game development", icon: "game", items: ["Unreal Engine", "Blueprints", "C++", "C#"] },
-    { title: "Programming", icon: "code", items: ["C", "Java (OOP)", "Python", "SQL", "Git", "GitHub"] },
+    { title: "Game development", icon: "game", items: ["Unreal Engine", "Blueprints", "C++"] },
+    { title: "Programming", icon: "code", items: ["C", "Java (OOP)", "Python", "SQL", "Git"] },
     { title: "Design & 3D", icon: "image", items: ["Affinity", "Vector editing", "Pixel editing", "3D modelling", "Rendering"] },
     { title: "Data & visualisation", icon: "chart", items: ["Pandas", "NumPy", "Matplotlib", "Seaborn"] },
   ],
